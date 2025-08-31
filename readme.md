@@ -8,7 +8,7 @@ Real-time monitoring dashboard for MediaMTX streaming server with live bandwidth
 
 ```bash
 pip install gradio requests pandas python-dateutil plotly
-python mediamtx_dashboard.py
+python app.py
 ```
 
 Dashboard: http://localhost:7860
